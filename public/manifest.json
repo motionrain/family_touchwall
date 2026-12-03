@@ -1,0 +1,27 @@
+{
+  "id": "/pocket",
+  "name": "HR Touchwall Pocket • Familien-App & Scanner",
+  "short_name": "HR Pocket",
+  "description": "Mobiler Scanner, Kalender, Aufgaben & Einkaufsliste für die Familien-Touchwall",
+  "start_url": "/pocket",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111418",
+  "theme_color": "#111418",
+  "categories": ["productivity", "lifestyle", "utilities"],
+  "icons": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
